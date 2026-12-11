@@ -1,8 +1,14 @@
 import React from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faLink, faMicrochip, faCode } from "@fortawesome/free-solid-svg-icons";
+import { faLink, faMicrochip, faCode, faFileLines } from "@fortawesome/free-solid-svg-icons";
 
 import "./styles/project.css";
+
+const CATEGORY = {
+	hardware: { icon: faMicrochip, label: "Hardware and robotics project, " },
+	software: { icon: faCode, label: "Software project, " },
+	publication: { icon: faFileLines, label: "Publication, " },
+};
 
 const toClassName = (badge) => badge.toLowerCase().replace(/\s+/g, "-");
 
@@ -35,10 +41,10 @@ const Project = (props) => {
 					<>
 						<FontAwesomeIcon
 							className="project-category-icon"
-							icon={category === "hardware" ? faMicrochip : faCode}
+							icon={CATEGORY[category].icon}
 						/>
 						<span className="visually-hidden">
-							{category === "hardware" ? "Hardware and robotics project, " : "Software project, "}
+							{CATEGORY[category].label}
 						</span>
 					</>
 				)}

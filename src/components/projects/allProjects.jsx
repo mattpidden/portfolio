@@ -10,6 +10,7 @@ const FILTERS = [
 	{ key: "all", label: "All" },
 	{ key: "hardware", label: "Hardware & Robotics" },
 	{ key: "software", label: "Software" },
+	{ key: "publication", label: "Publications" },
 ];
 
 const AllProjects = () => {
@@ -41,7 +42,7 @@ const AllProjects = () => {
 			</div>
 
 			<p className="visually-hidden" aria-live="polite">
-				Showing {projects.length} projects
+				Showing {projects.length} {projects.length === 1 ? "project" : "projects"}
 			</p>
 
 			<ul className="project-list-container">

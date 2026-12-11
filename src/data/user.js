@@ -51,7 +51,8 @@ const INFO = {
 		description: "I'm a robotics engineer and software developer who graduated with Distinction from Imperial College London (MSc Visual Computing and Robotics) and with first-class honours from the University of Bristol (BSc Computer Science), finishing in the top 10 of my year. I'm keen to work in marine robotics, where I can combine autonomy, computer vision and embedded systems with my background in yacht racing and my Yachtmaster Offshore qualification. I'm currently building a 3D-printed autonomous sailing vessel for marine data collection. Other highlights include The Revenger, a robot that broke the world record for solving a 4x4 Rubik’s Cube (45.305 seconds), and Santa Tracker, a Flutter app that reached #8 on the UK App Store with over 100,000 downloads. I'm available to work in Miami, FL from November 2026."
 	},
 
-	// category: "hardware" (robotics, microcontrollers, devices) or "software" (apps, websites, research code)
+	// category: "hardware" (robotics, microcontrollers, devices), "software" (apps, websites, research code)
+	// or "publication" (papers)
 	// badges: first is the project type (Personal / University / Commissioned / Hackathon),
 	// second is the status (In Progress / Archived)
 	projects: [{
@@ -75,6 +76,17 @@ const INFO = {
 		logos: [LOGOS.python, LOGOS.ros, LOGOS.raspberrypi],
 		linkText: "View GitHub",
 		link: "https://github.com/mattpidden/autonomous-surface-vessel",
+	},
+	{
+		title: "Spa-Bench: A Real-Robot Benchmark for Spatial Grounding in VLAs",
+		date: "October 2026",
+		category: "publication",
+		badges: ["University", "Preprint"],
+		description:
+			"A paper, written at Imperial College London with Justin Tien-Smith and Rolandos Alexandros Potamias, testing whether robot AI models understand phrases like \"the left cup\" or \"the second block\". I am joint first author. Across six real-robot tasks on an SO-101 arm, success fell from about 70% in familiar layouts to 41-52% in new ones. We released all 4,092 episodes.",
+		logos: [],
+		linkText: "View on arXiv",
+		link: "https://arxiv.org/abs/2610.12696",
 	},
 	{
 		title: "Foil Run iOS Game",

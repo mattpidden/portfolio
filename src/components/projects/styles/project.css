@@ -80,6 +80,7 @@
 .project-badge-in-progress { color: #1f7a45; background: #e2f5ea; }
 .project-badge-live { color: #0a6670; background: #ddf3f5; }
 .project-badge-completed { color: #3d5a80; background: #e6ecf4; }
+.project-badge-preprint { color: #3d5a80; background: #e6ecf4; }
 .project-badge-decommissioned { color: #65656d; background: #ededf0; }
 .project-badge-archived { color: #65656d; background: #ededf0; }
 
