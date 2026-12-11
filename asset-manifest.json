@@ -1,18 +1,18 @@
 {
   "files": {
-    "main.css": "/portfolio/static/css/main.dac2de09.css",
-    "main.js": "/portfolio/static/js/main.ea85854b.js",
+    "main.css": "/portfolio/static/css/main.0263731a.css",
+    "main.js": "/portfolio/static/js/main.311cb794.js",
     "static/media/roboto-500-latin.woff2": "/portfolio/static/media/roboto-500-latin.1c7e8aa0ba84e4f92e5f.woff2",
     "static/media/roboto-500-latin-ext.woff2": "/portfolio/static/media/roboto-500-latin-ext.a352ed92d427846d0a4f.woff2",
     "static/media/heebo-300-latin.woff2": "/portfolio/static/media/heebo-300-latin.86fa77ce7600a59d7f7d.woff2",
     "static/media/heebo-300-latin-ext.woff2": "/portfolio/static/media/heebo-300-latin-ext.83ab9f9435bfa36402db.woff2",
     "static/media/background-pattern.svg": "/portfolio/static/media/background-pattern.75a7f451163e32aae21f.svg",
     "index.html": "/portfolio/index.html",
-    "main.dac2de09.css.map": "/portfolio/static/css/main.dac2de09.css.map",
-    "main.ea85854b.js.map": "/portfolio/static/js/main.ea85854b.js.map"
+    "main.0263731a.css.map": "/portfolio/static/css/main.0263731a.css.map",
+    "main.311cb794.js.map": "/portfolio/static/js/main.311cb794.js.map"
   },
   "entrypoints": [
-    "static/css/main.dac2de09.css",
-    "static/js/main.ea85854b.js"
+    "static/css/main.0263731a.css",
+    "static/js/main.311cb794.js"
   ]
 }
