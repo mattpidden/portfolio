@@ -69,9 +69,9 @@ const Accessibility = () => (
 				completely.
 			</li>
 			<li>
-				My CV is a PDF and may not be fully accessible to screen readers.
-				If you need it in another format, email me and I will send you
-				one.
+				My CV and project portfolio are PDFs and may not be fully
+				accessible to screen readers. If you need either in another
+				format, email me and I will send you one.
 			</li>
 			<li>
 				Links to other websites, such as GitHub, LinkedIn, app stores and

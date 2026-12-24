@@ -80,6 +80,73 @@ html {
 	color: var(--primary-color);
 }
 
+/* CV and portfolio buttons: labelled so the two PDFs can't be confused */
+.homepage-docs {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin-left: 4px;
+}
+
+.homepage-doc {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	padding: 8px 16px;
+	border-radius: 10px;
+	border: 1.5px solid var(--link-color);
+	text-decoration: none;
+	line-height: 1.2;
+	transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+
+.homepage-doc-text {
+	display: flex;
+	flex-direction: column;
+}
+
+.homepage-doc-label {
+	font-family: var(--secondary-font);
+	font-weight: 500;
+	font-size: 14px;
+}
+
+.homepage-doc-meta {
+	font-size: 12px;
+}
+
+.homepage-doc-icon {
+	font-size: 18px;
+}
+
+.homepage-doc-download {
+	font-size: 14px;
+	margin-left: 4px;
+}
+
+.homepage-doc-cv {
+	background-color: var(--surface-color);
+	color: var(--link-color);
+}
+
+.homepage-doc-cv .homepage-doc-meta {
+	color: var(--secondary-color);
+}
+
+.homepage-doc-cv:hover {
+	background-color: var(--hover-tint);
+}
+
+.homepage-doc-portfolio {
+	background-color: var(--link-color);
+	color: #ffffff;
+}
+
+.homepage-doc-portfolio:hover {
+	background-color: #7f381a;
+	border-color: #7f381a;
+}
+
 .homepage-after-title {
 	display: flex;
 }
@@ -236,5 +303,26 @@ html {
 	.homepage-projects,
 	.homepage-contact {
 		padding-top: 90px;
+	}
+}
+
+@media (max-width: 600px) {
+	.homepage-socials {
+		flex-wrap: wrap;
+	}
+
+	.homepage-docs {
+		flex-basis: 100%;
+		margin: 18px 0 0;
+		gap: 10px;
+	}
+
+	.homepage-doc {
+		flex: 1 1 100%;
+		box-sizing: border-box;
+	}
+
+	.homepage-doc-download {
+		margin-left: auto;
 	}
 }

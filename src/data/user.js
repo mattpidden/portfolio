@@ -23,6 +23,8 @@ const LOGOS = {
 	csharp: icon("csharp", "C#"),
 	html: icon("html5", "HTML"),
 	css: icon("css3", "CSS"),
+	latex: icon("latex", "LaTeX"),
+	arduino: icon("arduino", "Arduino"),
 };
 
 const INFO = {
@@ -56,6 +58,17 @@ const INFO = {
 	// badges: first is the project type (Personal / University / Commissioned / Hackathon),
 	// second is the status (In Progress / Archived)
 	projects: [{
+		title: "Football Stadium Display",
+		date: "December 2026",
+		category: "hardware",
+		badges: ["Personal"],
+		description:
+			"A desk-sized American football stadium that follows live NFL and college games. C++ firmware on an ESP32 touchscreen streams ESPN scores over Wi-Fi, and a FreeRTOS task drives two LED strips for first-down markers and touchdown light shows, in a 3D-printed and aluminium case designed in Fusion 360.",
+		logos: [LOGOS.cpp, LOGOS.arduino],
+		linkText: "View GitHub",
+		link: "https://github.com/mattpidden/football-stadium-display",
+	},
+	{
 		title: "Damer Garden Care Website",
 		date: "November 2026",
 		category: "software",
@@ -84,7 +97,7 @@ const INFO = {
 		badges: ["University", "Preprint"],
 		description:
 			"A paper, written at Imperial College London with Justin Tien-Smith and Rolandos Alexandros Potamias, testing whether robot AI models understand phrases like \"the left cup\" or \"the second block\". I am joint first author. Across six real-robot tasks on an SO-101 arm, success fell from about 70% in familiar layouts to 41-52% in new ones. We released all 4,092 episodes.",
-		logos: [],
+		logos: [LOGOS.latex],
 		linkText: "View on arXiv",
 		link: "https://arxiv.org/abs/2610.12696",
 	},

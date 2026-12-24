@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { Helmet } from "react-helmet";
 
-import { faMailBulk, faFile } from "@fortawesome/free-solid-svg-icons";
+import { faMailBulk, faFile, faBookOpen, faDownload } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
 	faLinkedin,
@@ -137,23 +137,32 @@ const Homepage = () => {
 										Email Me
 									</Tooltip>
 								</>
-								<>
+								<div className="homepage-docs">
 									<a
 										href={`${process.env.PUBLIC_URL}/Matthew%20Pidden%20CV.pdf`}
 										target="_blank"
 										rel="noopener noreferrer"
-										className="download-cv-tooltip"
-										aria-label="View CV / Resume (PDF, opens in a new tab)"
+										className="homepage-doc homepage-doc-cv"
 									>
-										<FontAwesomeIcon
-											icon={faFile}
-											className="homepage-social-icon"
-										/>
+										<FontAwesomeIcon icon={faFile} className="homepage-doc-icon" />
+										<span className="homepage-doc-text">
+											<span className="homepage-doc-label">CV / Resume</span>
+											<span className="homepage-doc-meta">1 page · opens in new tab</span>
+										</span>
 									</a>
-									<Tooltip anchorSelect=".download-cv-tooltip" place="top">
-										View CV / Resume (PDF)
-									</Tooltip>
-								</>
+									<a
+										href={`${process.env.PUBLIC_URL}/Matthew%20Pidden%20Portfolio.pdf`}
+										download="Matthew Pidden Portfolio.pdf"
+										className="homepage-doc homepage-doc-portfolio"
+									>
+										<FontAwesomeIcon icon={faBookOpen} className="homepage-doc-icon" />
+										<span className="homepage-doc-text">
+											<span className="homepage-doc-label">Project Portfolio</span>
+											<span className="homepage-doc-meta">7 pages with photos · PDF download</span>
+										</span>
+										<FontAwesomeIcon icon={faDownload} className="homepage-doc-download" />
+									</a>
+								</div>
 							</div>
 						</div>
 
