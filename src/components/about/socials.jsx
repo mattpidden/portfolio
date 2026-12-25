@@ -73,14 +73,15 @@ const Socials = () => {
 			<div className="social">
 				<a
 					href={`${process.env.PUBLIC_URL}/Matthew%20Pidden%20Portfolio.pdf`}
-					download="Matthew Pidden Portfolio.pdf"
+					target="_blank"
+					rel="noopener noreferrer"
 				>
 					<div className="social-icon">
 						<FontAwesomeIcon icon={faBookOpen} className="social-icon" />
 					</div>
 
 					<div className="social-text">
-						Download Project Portfolio (PDF, 7 pages with photos)
+						View Project Portfolio (PDF, 7 pages with photos)<span className="visually-hidden"> (opens in a new tab)</span>
 					</div>
 				</a>
 			</div>
