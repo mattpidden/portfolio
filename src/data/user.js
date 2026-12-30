@@ -50,7 +50,7 @@ const INFO = {
 			"A Yachtmaster Offshore sailor and seasoned yacht racer.",
 			"Available to work in Miami FL from November 2026.",
 		],
-		description: "I'm a robotics engineer and software developer who graduated with Distinction from Imperial College London (MSc Visual Computing and Robotics) and with first-class honours from the University of Bristol (BSc Computer Science), finishing in the top 10 of my year. I'm keen to work in marine robotics, where I can combine autonomy, computer vision and embedded systems with my background in yacht racing and my Yachtmaster Offshore qualification. I'm currently building a 3D-printed autonomous sailing vessel for marine data collection. Other highlights include The Revenger, a robot that broke the world record for solving a 4x4 Rubik’s Cube (45.305 seconds), and Santa Tracker, a Flutter app that reached #8 on the UK App Store with over 100,000 downloads. I'm available to work in Miami, FL from November 2026."
+		description: "I'm a robotics engineer and software developer who graduated with Distinction from Imperial College London (MSc Visual Computing and Robotics) and with first-class honours from the University of Bristol (BSc Computer Science), finishing in the top 10 of my year. I'm keen to work in marine robotics, where I can combine autonomy, computer vision and embedded systems with my background in yacht racing and my Yachtmaster Offshore qualification. I'm currently building a 3D-printed autonomous sailing vessel for marine data collection. Other highlights include The Revenger, a robot that broke the world record for solving a 4x4 Rubik’s Cube (45.305 seconds), and Santa Tracker, a Flutter app that reached #8 on the UK App Store with 125,000 downloads. I'm available to work in Miami, FL from November 2026."
 	},
 
 	// category: "hardware" (robotics, microcontrollers, devices), "software" (apps, websites, research code)
@@ -109,8 +109,8 @@ const INFO = {
 		description:
 			"A physics-driven endless runner for iOS, built in Unity with C#. Players ride a hydrofoil, balancing lift and speed to stay on the water, in the spirit of Flappy Bird and Jetpack Joyride, with a strong focus on game feel and visual effects. Not yet on the App Store.",
 		logos: [LOGOS.unity, LOGOS.csharp],
-		linkText: "",
-		link: "",
+		linkText: "View Website",
+		link: "https://mattpidden.github.io/foilrun/marketing/",
 	},
 	{
 		title: "VLA-0 End-Effector Trace Conditioning",
@@ -206,7 +206,7 @@ const INFO = {
 		category: "software",
 		badges: ["Personal", "In Progress"],
 		description:
-			"A seasonal Santa-tracking app that reached #8 on the UK App Store, with 100k+ downloads and $10k+ in revenue. Built in Flutter with a Firebase backend, it is updated every December based on user feedback to keep growing its audience.",
+			"A seasonal Santa-tracking app that reached #8 overall on the UK App Store, with 125k downloads and $12k revenue from 1,850 purchases and 560k ad impressions. Built in Flutter with a Firebase backend, it is updated every December based on user feedback to keep growing its audience.",
 		logos: [LOGOS.flutter, LOGOS.firebase],
 		linkText: "View on App Store",
 		link: "https://apps.apple.com/gb/app/live-santa-tracker/id6473787738",
